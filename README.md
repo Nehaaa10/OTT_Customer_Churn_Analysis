@@ -235,35 +235,6 @@ Open the Python notebook and execute the cells sequentially to perform data load
 
 ---
 
-## 9. Repository Structure
-
-```text
-OTT-Customer-Churn-Analysis/
-│
-├── Dataset/
-│   ├── raw_dataset.csv
-│   └── cleaned_dataset.csv
-│
-├── Python/
-│   └── customer_churn_analysis.ipynb
-│
-├── SQL/
-│   └── churn_analysis_queries.sql
-│
-├── PowerBI/
-│   └── OTT_Churn_Dashboard.pbix
-│
-├── Reports/
-│   └── OTT_Churn_Analysis_Report.pdf
-│
-├── Screenshots/
-│   └── dashboard_preview.png
-│
-└── README.md
-```
-
----
-
 ## 10. Conclusion
 
 This project demonstrates practical knowledge of the end-to-end data analytics process, including data cleaning, exploratory data analysis, statistical visualization, SQL querying, and business intelligence reporting.
